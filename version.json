@@ -1,9 +1,11 @@
 {
   "name": "南山　すうじの森",
-  "version": "1.2.4",
-  "build": 7,
+  "version": "1.2.5",
+  "build": 8,
   "cards": 108,
-  "date": "2026-12-28",
+  "date": "2026-12-30",
   "regions": 9,
-  "facilities": 9
+  "facilities": 9,
+  "monsterLineages": 209,
+  "monsterForms": 627
 }
